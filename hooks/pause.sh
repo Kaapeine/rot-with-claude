@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-osascript "$SCRIPT_DIR/control-reels.applescript" pause 2>/dev/null || true
+python3 "$SCRIPT_DIR/reels.py" pause 2>/dev/null || true
 
 # Stop watcher
 PID_FILE="/tmp/reels-watcher.pid"
