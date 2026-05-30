@@ -1,0 +1,8 @@
+{
+  "name": "reels-while-thinking",
+  "version": "1.0.0",
+  "description": "Auto play/pause reels in Chrome while Claude works",
+  "author": {
+    "name": "vathsa"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "local-reels",
+  "owner": { "name": "vathsa" },
+  "plugins": [
+    {
+      "name": "reels-while-thinking",
+      "description": "Auto play/pause reels in Chrome while Claude works",
+      "source": "./"
+    }
+  ]
+}
